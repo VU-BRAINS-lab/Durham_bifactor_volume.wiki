@@ -81,4 +81,4 @@ In R, use this script [LD_BifactorVol_CorticalScatterPlots.R](https://github.com
 
 ### Brain Figures (Figures 2, 3, and 4)
 
-* See Brain Figures here
+* See Brain Figures [here] (https://github.com/VU-BRAINS-lab/Durham_bifactor_volume/wiki/Brain-Figures)
