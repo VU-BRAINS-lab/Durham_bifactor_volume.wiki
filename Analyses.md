@@ -74,7 +74,7 @@ In R, use this script [LD_BifactorVol_CorticalScatterPlots.R](https://github.com
 * Create a vector with all 68 cortical regions
 * Create a sum variable for all 68 cortical regions for each participant and convert from cubic mm to cubic cm
 * Create grouped variables for MRI model and race covariates
-* Make the covariates for race/ethnicity and MRI model into factors
+* Define the covariates as factors (sex, race/ethnicity, MRI model) or as numeric (psychopathology factors, age)
 * Run model
 * Convert the fitted object to the gamViz class to use the tools in mgcViz
 * Create scatterplots for each factor separately with specific formatting and save as png files
