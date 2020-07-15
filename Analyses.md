@@ -32,7 +32,7 @@ In Mplus, use the following scripts:
 
 All of the scripts above analyze associations between regional GMVs and the psychopathology factors from the bifactor model (general psychopathology, specific conduct problems, specific internalizing, and specific ADHD) controlling for the primary covariates (age, sex, race/ethnicity, MRI model), just as the primary scripts above. However, these scripts also control for the corresponding additional sensitivity covariates (ICV, total GMV, income and parental education). 
 
-### Data extraction (Tables S1, S2, S3, and S4)
+### Data extraction (Tables S1, S2, S3, S4, S5, and S6)
 
 In R, use this script: [LD_BifactorVol_ExtractingMplusResults.R](https://github.com/VU-BRAINS-lab/Durham_bifactor_volume/blob/master/LD_BifactorVol_ExtractingMplusResults.R) to extract data from the Mplus output files and perform FDR correction on the p-values. This script will create a .csv file with the factor name, standardized beta estimate, standard error of estimate, z-score, raw p-value, and FDR corrected p-value for each brain region that was included in the corresponding Mplus script and in the same order as analyzed in the script. 
 
@@ -47,7 +47,7 @@ In R, use this script: [LD_BifactorVol_ExtractingMplusResults.R](https://github.
 
 ### Demographics (Table 1)
 
-In R, use this script: [LD_BifactorVol_Demographics.R](https://github.com/VU-BRAINS-lab/Durham_bifactor_volume/blob/master/LD_BifactorVol_Demographics.R) to obtain the demographics for the final sample included in the primary analyses (N = 9,672). 
+In R, use this script: [LD_BifactorVol_Demographics.R](https://github.com/VU-BRAINS-lab/Durham_bifactor_volume/blob/master/LD_BifactorVol_Demographics.R) to obtain the demographics for the final sample included in the primary analyses (N = 9,608). 
 
 * Load data from the .dat file and append column names
 * Find mean and SD of sample age 
